@@ -1,0 +1,14 @@
+{
+  "title": "AARAV - Luxary 3BHK at your Place, Bangalore",
+  "description": "Explore an Indian real estate developer’s residential projects, including galleries, floor plans, dimensions, and 2D and 3D views, with easy access to contact information.",
+  "icons": {
+    "icon": "/favicon.png"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "robots": {
+    "index": true
+  }
+}
